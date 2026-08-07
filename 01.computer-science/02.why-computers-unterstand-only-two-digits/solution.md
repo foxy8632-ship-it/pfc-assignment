@@ -1,7 +1,7 @@
 # 📝 Solution: Why Computers Understand Only Two Digits?
 
 **Student Name:** Hein Khant Lin
-**Date:** 2026.08.6
+**Date:** [6.08.2026]
 
 ---
 
@@ -37,7 +37,7 @@
 * **Answer:** `5`
 
 #### (b) Decimal Value of Binary `10011`
-* **Raised Fingers:** Little (16) + Index  (2) +  (1)
+* **Raised Fingers:** Little (16) + Index  (2) +  Thumb (1)
 * **Answer:** 19
 
 #### (c) Converting Decimal `13` to 5-bit Binary

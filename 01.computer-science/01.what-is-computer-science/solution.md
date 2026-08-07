@@ -1,7 +1,7 @@
 # 📝 Solution: What is Computer Science?
 
 **Student Name:** Hein Khant Lin
-**Date:** 2026-08-6
+**Date:** [6.08.2026]
 
 ---
 
